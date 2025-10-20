@@ -31,7 +31,7 @@ The project can be accessed in [https://maikuh.gitlab.io/unapec-pensum-tracker/]
 
 ## What's next?
 
--   Include the scraper in GitLab's CI/CD, so that it runs each time there is a push in the repo.
+-   Include the scraper in GH Actions, so that it runs each time there is a push in the repo.
 -   Refactoring (WIP)
 -   A Summary of subjects taken
 -   Add Testing
